@@ -1,0 +1,23 @@
+{
+  "name": "@email-drafter/drafter",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "bun build src/handler.ts --target=node --format=esm --outfile dist/index.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/bedrock-sdk": "^0.33.7",
+    "@anthropic-ai/sdk": "^0.127.0",
+    "@aws-sdk/client-secrets-manager": "^3.1136.0",
+    "@email-drafter/core": "workspace:*",
+    "luxon": "^3.7.2"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.163",
+    "@types/bun": "latest",
+    "@types/luxon": "^3.7.5",
+    "typescript": "^5"
+  }
+}

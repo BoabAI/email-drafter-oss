@@ -1,0 +1,10 @@
+{
+  "name": "email-drafter",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*", "functions/*"],
+  "scripts": {
+    "dev": "bun --filter web dev",
+    "test": "bun test",
+    "typecheck": "bun --filter '*' typecheck"
+  }
+}

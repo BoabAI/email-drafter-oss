@@ -1,0 +1,28 @@
+{
+  "name": "@email-drafter/core",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5",
+    "@types/luxon": "^3"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema.ts",
+    "./engine": "./src/engine.ts",
+    "./dynamo-store": "./src/dynamo-store.ts"
+  },
+  "dependencies": {
+    "zod": "^4",
+    "@aws-sdk/client-dynamodb": "^3",
+    "@aws-sdk/lib-dynamodb": "^3",
+    "luxon": "^3"
+  }
+}
